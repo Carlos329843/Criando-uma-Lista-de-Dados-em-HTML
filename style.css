@@ -1,0 +1,392 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #ffffff;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+h1 {
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #ffffff;
+    margin-top: 30px;
+    padding: 0 20px;
+}
+
+.subtitle {
+    color: #ffffff;
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    padding: 20px;
+}
+
+.image-container {
+    position: relative;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 800px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#office-img, #solar-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+area {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+area:hover {
+    opacity: 0.7;
+}
+
+.map-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.highlight-area {
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 2px solid #3498db;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+    display: none;
+}
+
+.highlight-area.active {
+    display: block;
+}
+
+.instructions {
+    background-color: #e8f4fc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 0.95rem;
+}
+
+.info-container {
+    padding: 20px;
+    background-color: #fd4444;
+    border-radius: 8px;
+    margin: 20px;
+}
+
+.dept-info {
+    background-color: rgb(237, 49, 49);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(93, 37, 37, 0.1);
+    margin-bottom: 20px;
+    display: none;
+    animation: fadeIn 0.5s;
+}
+
+.dept-info.active {
+    display: block;
+}
+
+.dept-title {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilos para o mapa bônus */
+.bonus-section {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #f0f8ff;
+    border-radius: 10px;
+}
+
+.bonus-title {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.bonus-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.bonus-map {
+    flex: 1;
+    min-width: 300px;
+}
+
+.planet-info {
+    flex: 1;
+    min-width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(29, 39, 115, 0.1);
+}
+
+.planet-highlight {
+    position: absolute;
+    background-color: rgba(231, 76, 60, 0.3);
+    border: 2px solid #e74c3c;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    display: none;
+}
+
+.planet-highlight.active {
+    display: block;
+}
+
+.planet-detail {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: none;
+    animation: fadeIn 0.5s;
+}
+
+.planet-detail.active {
+    display: block;
+}
+
+.planet-title {
+    color: #e74c3c;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #7f8c8d;
+    border-top: 1px solid #eee;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .bonus-container {
+        flex-direction: column;
+    }
+    
+    h1 {
+        font-size: 2rem;
+        padding: 20px;
+    }
+    
+    .info-container {
+        margin: 10px;
+    }
+}
+body {
+    background: url('cv].jpg') no-repeat center center / cover;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* une bordas */
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  
+  caption {
+    caption-side: top;          /* ou bottom */
+    font-weight: 600;
+    text-align: left;
+    padding: 0.5rem 0;
+    color: #ffffff;
+  }
+  
+  thead th {
+    background: #0f62fe;        /* azul */
+    color: #fff;
+    text-align: left;
+  }
+  
+  th, td {
+    border: 1px solid #ffffff;
+    padding: 0.75rem;
+  }
+  
+  tbody tr:nth-child(odd) {
+    background: #9baecb;        /* zebra */
+  }
+  
+  tbody tr:hover {
+    background: #111720;        /* realce ao passar o mouse */
+  }
+  
+  tfoot th, tfoot td {
+    background: #bf5555;
+    font-weight: 600;
+  }
+  
+
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe600; /* Fundo amarelo */
+  }
+  
+  /* Barra de navegação */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+  
+  }
+  
+  /* Listas */
+  .menu {
+    list-style: none;
+    display: flex;
+    gap: 20px; /* Espaçamento entre itens */
+  }
+  
+  .menu li a {
+    text-decoration: navajowhite;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .menu li a:hover {
+    color: #000; /* Destaque no hover */
+  }
+  
+  /* Ícone do carrinho */
+  .menu li:last-child a {
+    font-size: 18px;
+  }
+  
+  /* Responsivo */
+  @media (max-width: 768px) {
+    .topbar {
+      flex-direction: column;
+      gap: 12px;
+    }
+  
+    .menu {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+  }
+  
+/* Adicione isso ao seu arquivo style.css */
+
+/* Estilos para listas */
+ol, ul {
+    margin: 15px 0;
+    padding-left: 30px;
+}
+
+li {
+    margin: 8px 0;
+    color: #ffffff;
+}
+
+.formatted-content h3 {
+    color: #3498db;
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.formatted-content h4 {
+    color: #2ecc71;
+    margin-top: 15px;
+    padding: 0 20px;
+}
+
+.weapon-tips {
+    background-color: rgba(52, 152, 219, 0.1);
+    border-left: 4px solid #3498db;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Estilos específicos para listas de armas */
+.formatted-content ul ul,
+.formatted-content ol ul {
+    margin: 5px 0 5px 20px;
+    font-size: 0.95em;
+}
+
+.formatted-content ul ul li,
+.formatted-content ol ul li {
+    margin: 3px 0;
+    color: #bdc3c7;
+}
+
+/* Destaque para itens importantes */
+li strong {
+    color: #3498db;
+}
+
+/* Responsividade para listas */
+@media (max-width: 768px) {
+    .formatted-content ol,
+    .formatted-content ul {
+        padding-left: 20px;
+    }
+    
+    .formatted-content ul ul,
+    .formatted-content ol ul {
+        padding-left: 15px;
+    }
+}
